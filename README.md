@@ -65,7 +65,7 @@ aws ecs update-service \
 ## Local Development (Docker Compose)
 
 ```bash
-cd ~/day5-docker
+cd ~/async-pipeline-docker
 docker compose up -d --build
 docker compose ps
 ```
