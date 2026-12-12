@@ -1,6 +1,6 @@
 # Async Pipeline Docker (AWS + Terraform + GitHub Actions)
 
-Asynchronous job processing pipeline built with **FastAPI**, **Worker** (PII masking & error simulation), **Amazon SQS**, **Amazon S3**, **Amazon ECR**, and **Amazon ECS Fargate**, provisioned with **Terraform** and deployed via **GitHub Actions**[cite: 1, 5].
+Asynchronous job processing pipeline built with **FastAPI**, **Worker** (PII masking & error simulation), **Amazon SQS**, **Amazon S3**, **Amazon ECR**, and **Amazon ECS Fargate**, provisioned with **Terraform** and deployed via **GitHub Actions**.
 
 ## Architecture Overview
 
