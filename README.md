@@ -23,7 +23,7 @@ flowchart LR
 
 ## Prerequisites
 
-- **OS / Shell**: Linux / WSL2 (Ubuntu) with `git` and `curl`[
+- **OS / Shell**: Linux / WSL2 (Ubuntu) with `git` and `curl`
 - **Containers**: Docker Engine & Docker Compose (for local testing)
 - **AWS**: AWS CLI configured (`ap-northeast-1`) with credentials for Terraform
 - **IaC & CI/CD**: Terraform CLI, GitHub repository (`NakamuraToshiya/async-pipeline-docker`), and GitHub OIDC trust configured for the deploy IAM role
